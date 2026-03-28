@@ -1,0 +1,35 @@
+# --- [1] 보안 및 환경 설정 (가장 중요: MySQL 비밀번호가 들어있음) ---
+.env
+.env.backup
+.env.production
+.env.local
+.env.testing
+/storage/*.key
+
+# --- [2] 의존성 라이브러리 (용량이 크고 명령어 설치 가능) ---
+/vendor
+/node_modules
+
+# --- [3] 라라벨 실행 중 생성되는 임시 파일들 ---
+/storage/app/*
+!/storage/app/public/
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/logs/*.log
+
+# --- [4] Vite / React 빌드 결과물 ---
+/public/build
+/public/hot
+
+# --- [5] MySQL 관련 (SQL 덤프 파일 등) ---
+*.sql
+.mysql_history
+
+# --- [6] 에디터 및 OS 설정 파일 ---
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+.phpunit.result.cache
